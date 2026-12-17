@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Blinds On A Budget - Tesla</title>
+<style>body{font-family:system-ui,-apple-system,Roboto,sans-serif;margin:0;padding:40px 24px;text-align:center;color:#3b2a1e;background:#faf6f1}p{font-size:18px}</style></head>
+<body><p id="m">Connecting to Tesla...</p>
+<script>
+(function(){
+  var q = new URLSearchParams(location.search), out = new URLSearchParams();
+  ["code","state","error","error_description","locale","issuer"].forEach(function(k){ if (q.get(k) !== null) out.set(k, q.get(k)); });
+  if (!out.get("code") && !out.get("error")) { document.getElementById("m").textContent = "Nothing to connect."; return; }
+  location.replace("https://pbx.shopblindsonabudget.com/c3/tesla/callback?" + out.toString());
+})();
+</script></body></html>

@@ -8,6 +8,6 @@
   var q = new URLSearchParams(location.search), out = new URLSearchParams();
   ["code","state","error","error_description","locale","issuer"].forEach(function(k){ if (q.get(k) !== null) out.set(k, q.get(k)); });
   if (!out.get("code") && !out.get("error")) { document.getElementById("m").textContent = "Nothing to connect."; return; }
-  location.replace("https://pbx.shopblindsonabudget.com/c3/tesla/callback?" + out.toString());
+  location.replace("https://pbx.shopblindsonabudget.com:8095/c3/tesla/callback?" + out.toString());
 })();
 </script></body></html>
